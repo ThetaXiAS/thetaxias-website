@@ -74,7 +74,9 @@ gave you and approved. Never write a quote for someone.
 
 **Add a newsletter.** Open Newsletters, add an item. Type the name (The Taxi News), pick the issue
 (Spring, Fall and so on), type the year, and upload the PDF. The newest issue goes to the top on its own,
-so older issues can be added in any order. Try to keep each PDF under about 10 MB so it opens fast on a phone.
+so older issues can be added in any order. The newest four show on the page and the rest sit under an
+"Older issues" list that opens with a tap. If two issues share a term and year, the one higher in the list
+shows first. Try to keep each PDF under about 10 MB so it opens fast on a phone.
 
 ## Turn on the Instagram feed (free)
 

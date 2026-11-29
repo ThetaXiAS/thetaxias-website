@@ -183,6 +183,12 @@
         });
       var section = box.closest("section");
       if (!issues.length) { if (section) section.hidden = true; return; }
+      // Show the newest few up front. Older issues go in a fold-out list so the page stays short.
+      var SHOW = 4, older = null;
+      if (issues.length > SHOW + 1) {
+        older = el("details", "older-issues");
+        older.appendChild(el("summary", "", "Older issues (" + (issues.length - SHOW) + ")"));
+      }
       issues.forEach(function (n, i) {
         var file = String(n.file).trim();
         if (!/^(https?:\/\/|\/?assets\/)/.test(file)) return;
@@ -196,8 +202,9 @@
         a.href = file; a.target = "_blank"; a.rel = "noopener";
         a.setAttribute("aria-label", "Read " + name + " (PDF, opens in a new tab)");
         row.appendChild(a);
-        box.appendChild(row);
+        (older && i >= SHOW ? older : box).appendChild(row);
       });
+      if (older) box.appendChild(older);
     },
 
     news: function (box, rows) {

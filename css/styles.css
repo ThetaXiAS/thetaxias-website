@@ -880,6 +880,14 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
 }
 .download strong { display: block; font-size: 1.1rem; }
 .download span { color: var(--muted); font-size: 0.9rem; }
+.older-issues > summary {
+  cursor: pointer;
+  padding: 1.25rem 0;
+  font-weight: 600;
+  border-bottom: 1px solid var(--line);
+}
+.older-issues > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.older-issues[open] > summary { border-bottom-color: transparent; }
 
 .page-head figure .photo { aspect-ratio: 4 / 3; }
 
