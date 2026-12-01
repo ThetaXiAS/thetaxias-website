@@ -6,9 +6,9 @@ Almost everything that changes each semester is edited through simple forms, not
 ## The short version
 
 1. Open **app.pagescms.org** and sign in (see "Getting access" below).
-2. Pick the **thetaxias-website** repo, then switch the branch menu from main to **launch-prep**.
-   Until the new site launches, all edits go on launch-prep. If the CMS offers to create a `.pages.yml`,
-   you're still on main: don't press it, switch branches instead.
+2. Pick the **thetaxias-website** repo and make sure the branch menu says **main**.
+   The site launched Dec 1, 2026, and main is the live site, so anything you save shows up on thetaxias.org
+   a minute or two later. Don't use launch-prep anymore: it's the old pre-launch branch.
 3. Pick what you want to change from the list on the left (Members, Events, and so on).
 4. Edit the form, then press **Save**. The site updates a minute or two after it is saved.
 
@@ -51,9 +51,9 @@ still plain text in the page files. See CONTENT.md, or ask the person who runs t
 ## How to do the common things
 
 **Add or change a member.** Open Members. Find the person (or add a new item at the bottom). Fill in:
-- Which group: Executive board, Brothers, or Associate members. This decides where the card shows.
-- Position now: for example President. Brothers with no office: Brother. Associate members: Associate member.
-- Roll number: digits only (like 1016). Leave empty for associate members.
+- Which group: Executive board or Brothers. This decides where the card shows. The site lists actives only, no associate members.
+- Position now: for example President. Brothers with no office: Brother.
+- Roll number: digits only (like 1016). Leave it empty if you don't know it yet.
 - Class standing and graduation year. The page shows them as "Junior, Class of 2028".
 - Bio: 2 or 3 sentences, same style for everyone. Ask the brother first.
 - Past positions: for example Secretary, Social Chair. Leave empty if none.
@@ -117,5 +117,5 @@ The same content lives in plain files in the `data` folder: `members.json`, `alu
 - The member, house, quote, event and news content loads when the page opens. If someone has JavaScript turned
   off, those parts show a short message instead.
 - Saving in the CMS saves straight to the repo's branch. Check what you changed on the site afterward.
-- The CMS works on whichever branch you pick. Until launch, `main` has no forms, so always pick `launch-prep`.
-  After `launch-prep` is merged into `main` at launch, use `main` from then on.
+- The CMS works on whichever branch you pick. Always pick `main`: it's the live site. (Before launch we used
+  `launch-prep`; that branch is old now.)
