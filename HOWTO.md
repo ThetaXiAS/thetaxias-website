@@ -122,3 +122,4 @@ The same content lives in plain files in the `data` folder: `members.json`, `alu
 - Saving in the CMS saves straight to the repo's branch. Check what you changed on the site afterward.
 - The CMS works on whichever branch you pick. Always pick `main`: it's the live site. (Before launch we used
   `launch-prep`; that branch is old now.)
+- If a change is merged but the live site doesn't update after a few minutes, GitHub probably skipped the publish step. Any new commit to `main` makes it publish again.
