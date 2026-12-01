@@ -1413,7 +1413,7 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
 .gallery .photo { aspect-ratio: 1 / 1; }
 .gallery .feature { grid-column: span 2; }
 .gallery .feature .photo { aspect-ratio: auto; flex: 1; min-height: 14rem; }
-.gallery .feature .photo img { object-position: center 45%; }
+.gallery .feature .photo img { position: absolute; inset: 0; object-position: center 45%; }
 .gallery figcaption { padding-top: 0.55rem; font-size: 0.85rem; color: var(--muted); }
 @media (max-width: 640px) {
   .gallery { grid-template-columns: 1fr 1fr; }
