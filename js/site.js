@@ -206,6 +206,40 @@ document.documentElement.classList.add("js");
   });
 })();
 
+// Send Formspree forms in the background so people stay on our page and see a
+// thank-you message here, instead of landing on Formspree's plain "Thanks!" page.
+// Without JavaScript the form still posts the normal way.
+(function () {
+  if (!window.fetch || !window.FormData) return;
+  document.querySelectorAll('form[action^="https://formspree.io/"]').forEach(function (form) {
+    if (form.hasAttribute("data-pending")) return;
+    var status = form.querySelector(".form-status");
+    var button = form.querySelector('button[type="submit"]');
+    var buttonText = button ? button.textContent : "";
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (button) { button.disabled = true; button.textContent = "Sending..."; }
+      if (status) { status.classList.remove("is-error"); status.textContent = ""; }
+      fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" }
+      }).then(function (res) {
+        if (!res.ok) throw new Error("Formspree error " + res.status);
+        form.reset();
+        if (status) status.textContent = "Thanks! Your message is on its way. We'll get back to you soon.";
+      }).catch(function () {
+        if (status) {
+          status.classList.add("is-error");
+          status.textContent = "Something went wrong and your message didn't send. Please try again, or email us at secthetaxias@gmail.com.";
+        }
+      }).then(function () {
+        if (button) { button.disabled = false; button.textContent = buttonText; }
+      });
+    });
+  });
+})();
+
 // Keep the footer year current so it doesn't go stale
 (function () {
   var year = document.getElementById("year");
