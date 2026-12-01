@@ -29,6 +29,9 @@ content:
         options:
           values: [Freshman, Sophomore, Junior, Senior, Graduate student]
       - { name: grad_year, label: Graduation year (like 2028), type: string }
+      - { name: major, label: Major (optional), type: string }
+      - { name: hometown, label: Hometown (optional, like Darien, Illinois), type: string }
+      - { name: pledge_class, label: Pledge class (optional, like Fall 2026), type: string }
       - { name: bio, label: Bio (2 to 3 sentences), type: text }
       - { name: past_positions, label: Past positions in the chapter, type: string }
 

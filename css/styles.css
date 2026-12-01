@@ -1226,6 +1226,7 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
 .member-plate .meta { margin: 0; }
 .member-year, .member-bio, .member-positions { margin: 0; padding-inline: 0.35rem; }
 .member-year { margin-top: 0.75rem; font-size: 0.88rem; font-weight: 600; color: var(--ink-soft); }
+.member-facts { margin: 0.35rem 0 0; padding: 0 0.35rem; list-style: none; font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
 .member-year:empty::before { content: "Class year coming soon"; font-weight: 500; font-style: italic; color: var(--muted); }
 .member-bio {
   margin: 0.7rem 0.35rem 0;
