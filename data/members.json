@@ -48,22 +48,50 @@
     "grad_year": "2027"
   },
   {
+    "name": "Alejandro Wilson",
+    "group": "Brothers",
+    "role": "Philanthropy Chair",
+    "photo": "assets/images/members/alejandro-wilson.jpg",
+    "grad_year": "2030",
+    "major": "Mechanical Engineering",
+    "hometown": "Chicago, Illinois",
+    "pledge_class": "Fall 2026",
+    "bio": "Hola soy Alejandro, I love spending time with my friends and watching Bears games with my dad 🐻⬇️. I also enjoy baking whenever I get a chance."
+  },
+  {
     "name": "Hunter Bent",
     "group": "Brothers",
-    "role": "Brother",
+    "role": "Risk Chair",
     "roll": "1016"
   },
   {
-    "name": "Ryan Angulo",
+    "name": "Justin Seul",
     "group": "Brothers",
-    "role": "Brother",
-    "roll": "1030"
+    "role": "Member Education and Brotherhood Chair",
+    "roll": "1031"
   },
   {
     "name": "Tony Sendeha",
     "group": "Brothers",
-    "role": "Brother",
+    "role": "Social Chair",
     "roll": "1029"
+  },
+  {
+    "name": "Zach DeMonte",
+    "group": "Brothers",
+    "role": "Brotherhood Chair",
+    "roll": "1039"
+  },
+  {
+    "name": "Ryan Angulo",
+    "group": "Brothers",
+    "role": "Sports Chair",
+    "roll": "1030"
+  },
+  {
+    "name": "Grady Burson",
+    "group": "Brothers",
+    "role": "Mental Health Chair"
   },
   {
     "name": "Jack Tschosik",
@@ -78,15 +106,9 @@
     "roll": "1018"
   },
   {
-    "name": "Justin Seul",
-    "group": "Brothers",
-    "role": "Brotherhood Chair",
-    "roll": "1031"
-  },
-  {
     "name": "Gabe Fernandes",
     "group": "Brothers",
-    "role": "Philanthropy",
+    "role": "Brother",
     "roll": "1032"
   },
   {
@@ -114,12 +136,6 @@
     "roll": "1038"
   },
   {
-    "name": "Zach DeMonte",
-    "group": "Brothers",
-    "role": "Brotherhood Chair",
-    "roll": "1039"
-  },
-  {
     "name": "Simon Bruening-Wright",
     "group": "Brothers",
     "role": "Brother",
@@ -127,11 +143,6 @@
   },
   {
     "name": "Sam Albrecht",
-    "group": "Brothers",
-    "role": "Brother"
-  },
-  {
-    "name": "Grady Burson",
     "group": "Brothers",
     "role": "Brother"
   },
@@ -149,16 +160,5 @@
     "name": "Eli Sering",
     "group": "Brothers",
     "role": "Brother"
-  },
-  {
-    "name": "Alejandro Wilson",
-    "group": "Brothers",
-    "role": "Philanthropy Chair",
-    "photo": "assets/images/members/alejandro-wilson.jpg",
-    "grad_year": "2030",
-    "major": "Mechanical Engineering",
-    "hometown": "Chicago, Illinois",
-    "pledge_class": "Fall 2026",
-    "bio": "Hola soy Alejandro, I love spending time with my friends and watching Bears games with my dad 🐻⬇️. I also enjoy baking whenever I get a chance."
   }
 ]
