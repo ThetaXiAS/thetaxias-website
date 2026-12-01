@@ -1,9 +1,9 @@
 [
   {
-    "name": "Hunter Bent",
+    "name": "Cooper Pensinger",
     "group": "Executive board",
     "role": "President",
-    "roll": "1016"
+    "roll": "1026"
   },
   {
     "name": "Domantas Balsys",
@@ -18,10 +18,26 @@
     "roll": "1025"
   },
   {
-    "name": "Ryan Angulo",
+    "name": "Connor Topf",
     "group": "Executive board",
     "role": "Secretary",
-    "roll": "1030"
+    "photo": "assets/images/members/connor-topf.jpg",
+    "standing": "Freshman",
+    "grad_year": "2030",
+    "major": "Computer Information Systems",
+    "hometown": "Darien, Illinois",
+    "pledge_class": "Fall 2026",
+    "bio": "I'm a freshman studying Computer Information Systems. I like figuring out how systems work under the hood, and lately I've been getting into AI and how to make models run more efficiently. I'm excited to meet new people and help support my brothers in the fraternity!"
+  },
+  {
+    "name": "James Fleming",
+    "group": "Executive board",
+    "role": "Scholarship"
+  },
+  {
+    "name": "Hudson Turman",
+    "group": "Executive board",
+    "role": "Recruitment"
   },
   {
     "name": "Gavin Roby",
@@ -32,15 +48,61 @@
     "grad_year": "2027"
   },
   {
+    "name": "Alejandro Wilson",
+    "group": "Brothers",
+    "role": "Philanthropy Chair",
+    "photo": "assets/images/members/alejandro-wilson.jpg",
+    "grad_year": "2030",
+    "major": "Mechanical Engineering",
+    "hometown": "Chicago, Illinois",
+    "pledge_class": "Fall 2026",
+    "bio": "Hola soy Alejandro, I love spending time with my friends and watching Bears games with my dad 🐻⬇️. I also enjoy baking whenever I get a chance."
+  },
+  {
+    "name": "Hunter Bent",
+    "group": "Brothers",
+    "role": "Risk Chair",
+    "roll": "1016"
+  },
+  {
+    "name": "Justin Seul",
+    "group": "Brothers",
+    "role": "Member Education and Brotherhood Chair",
+    "roll": "1031"
+  },
+  {
     "name": "Tony Sendeha",
-    "group": "Executive board",
-    "role": "Recruitment",
+    "group": "Brothers",
+    "role": "Social Chair",
     "roll": "1029"
   },
   {
+    "name": "Zach DeMonte",
+    "group": "Brothers",
+    "role": "Brotherhood Chair",
+    "roll": "1039"
+  },
+  {
+    "name": "Gavin Leutgert",
+    "group": "Brothers",
+    "role": "Ritual Chair",
+    "roll": "1035"
+  },
+  {
+    "name": "Ryan Angulo",
+    "group": "Brothers",
+    "role": "Sports Chair",
+    "roll": "1030"
+  },
+  {
+    "name": "Grady Burson",
+    "group": "Brothers",
+    "role": "Mental Health Chair"
+  },
+  {
     "name": "Jack Tschosik",
-    "group": "Executive board",
-    "role": "Scholarship",
+    "group": "Brothers",
+    "role": "Brother",
     "roll": "1024"
   },
   {
@@ -50,28 +112,10 @@
     "roll": "1018"
   },
   {
-    "name": "Cooper Pensinger",
-    "group": "Brothers",
-    "role": "President Elect",
-    "roll": "1026"
-  },
-  {
-    "name": "Justin Seul",
-    "group": "Brothers",
-    "role": "Brotherhood Chair",
-    "roll": "1031"
-  },
-  {
     "name": "Gabe Fernandes",
     "group": "Brothers",
-    "role": "Philanthropy",
-    "roll": "1032"
-  },
-  {
-    "name": "Gavin Leutgert",
-    "group": "Brothers",
     "role": "Brother",
-    "roll": "1035"
+    "roll": "1032"
   },
   {
     "name": "Alex Safranek",
@@ -92,12 +136,6 @@
     "roll": "1038"
   },
   {
-    "name": "Zach DeMonte",
-    "group": "Brothers",
-    "role": "Brotherhood Chair",
-    "roll": "1039"
-  },
-  {
     "name": "Simon Bruening-Wright",
     "group": "Brothers",
     "role": "Brother",
@@ -105,11 +143,6 @@
   },
   {
     "name": "Sam Albrecht",
-    "group": "Brothers",
-    "role": "Brother"
-  },
-  {
-    "name": "Grady Burson",
     "group": "Brothers",
     "role": "Brother"
   },
@@ -124,34 +157,7 @@
     "role": "Brother"
   },
   {
-    "name": "James Fleming",
-    "group": "Brothers",
-    "role": "Brother"
-  },
-  {
     "name": "Eli Sering",
-    "group": "Brothers",
-    "role": "Brother"
-  },
-  {
-    "name": "Connor Topf",
-    "group": "Brothers",
-    "role": "Corresponding Secretary (2027)",
-    "photo": "assets/images/members/connor-topf.jpg",
-    "standing": "Freshman",
-    "grad_year": "2030",
-    "major": "Computer Information Systems",
-    "hometown": "Darien, Illinois",
-    "pledge_class": "Fall 2026",
-    "bio": "I'm a freshman studying Computer Information Systems. I like figuring out how systems work under the hood, and lately I've been getting into AI and how to make models run more efficiently. I'm excited to meet new people and help support my brothers in the fraternity!"
-  },
-  {
-    "name": "Hudson Turman",
-    "group": "Brothers",
-    "role": "Brother"
-  },
-  {
-    "name": "Alejandro Wilson",
     "group": "Brothers",
     "role": "Brother"
   }
