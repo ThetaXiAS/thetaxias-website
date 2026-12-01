@@ -55,12 +55,15 @@ still plain text in the page files. See CONTENT.md, or ask the person who runs t
 - Position now: for example President. Brothers with no office: Brother.
 - Roll number: digits only (like 1016). Leave it empty if you don't know it yet.
 - Class standing and graduation year. The page shows them as "Junior, Class of 2028".
+- Major, hometown and pledge class (all optional). Each shows as a small line under the class year, only when filled in. Write the pledge class like "Fall 2026".
 - Bio: 2 or 3 sentences, same style for everyone. Ask the brother first.
 - Past positions: for example Secretary, Social Chair. Leave empty if none.
 Empty fields show a soft "coming soon" line on the site, so nothing looks broken while you work.
 
 **Add a photo.** In any form with a Photo field, press the photo box and upload a JPG. Use about 1600 pixels
-on the long side. Member photos work best as portraits (taller than wide). Where there is a
+on the long side. Member photos work best as portraits (taller than wide). On the Brothers list the photo
+shows as a square, so a square headshot of about 800 by 800 pixels with the face in the middle looks best.
+If you add photo files by hand, member photos go in assets/images/members, named like connor-topf.jpg. Where there is a
 "describe the photo" box, write one plain sentence about who and what is in it. That box is for screen readers.
 
 **Add an event.** Open Upcoming events, add an item. Title and date are required. The date is the only

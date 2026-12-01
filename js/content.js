@@ -80,6 +80,16 @@
         if (has(m.standing)) year.push(m.standing);
         if (has(m.grad_year)) year.push("Class of " + m.grad_year);
         card.appendChild(el("p", "member-year", year.join(", ")));
+        // Optional bio-header lines. Each shows only when it's filled in.
+        var facts = [];
+        if (has(m.major)) facts.push(m.major);
+        if (has(m.hometown)) facts.push("From " + m.hometown);
+        if (has(m.pledge_class)) facts.push(m.pledge_class + " pledge class");
+        if (facts.length) {
+          var ul = el("ul", "member-facts");
+          facts.forEach(function (f) { ul.appendChild(el("li", "", f)); });
+          card.appendChild(ul);
+        }
         card.appendChild(el("p", "member-bio", m.bio));
         var dl = el("dl", "member-positions");
         var now = el("div"); now.appendChild(el("dt", "", "Now")); now.appendChild(el("dd", "", m.role));
