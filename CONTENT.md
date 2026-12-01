@@ -33,6 +33,7 @@ Your tasks are in the RAIL with "Writers" in the "Working on it" column. Send fi
 - **Short beats long.** Headlines 8 words or fewer. The text under a headline: 25 words or fewer. Home hero intro: 20 words max.
 - **Plain and specific.** Real numbers, names and years ("$49,975 last year") beat adjectives ("amazing", "elevate", "unparalleled").
 - **One voice.** Confident and warm, like a brother talking to an alumnus or a parent. No slang, no corporate filler.
+- **Match the Scholarships page.** Jack Tschosik's scholarship write-up (Dec 2026) is the model for site copy: plain full sentences, warm without hype, and every amount, GPA rule and timing spelled out.
 - **No em dashes or en dashes.** Use a period, comma or colon. Use a plain hyphen for ranges (2026-27).
 - **Same template for repeated things.** Every bio, event or news post follows the same pattern as the others on that page.
 - **Alt text** for photos: one plain sentence saying who and what is in the photo. Don't start with "Image of".
