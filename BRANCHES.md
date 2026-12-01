@@ -5,7 +5,8 @@ Read this before doing any Git work in this repo. It explains why there are 8 br
 ## TL;DR
 
 - **`launch-prep` is the current working branch.** Start all new work from it.
-- **`main` is frozen on purpose** (still at `509ab93`, the Oct 7 first rebuild). It gets `launch-prep` merged in once in one PR, after the Writers tasks in the RAIL are done. Nothing is live from `main` yet: thetaxias.org still runs on GoDaddy, and GitHub Pages is not on.
+- **Update Dec 1, 2026: `launch-prep` was merged into `main` for launch** (Gavin's call: launch now, fill in Writers content later through Pages CMS). `main` is now the branch GitHub Pages serves for thetaxias.org. From here, branch from `main` and open PRs into `main`, and point Pages CMS at `main`. The notes below are the history of how we got here.
+- **`main` was frozen on purpose until Dec 1** (still at `509ab93`, the Oct 7 first rebuild). It gets `launch-prep` merged in once in one PR, after the Writers tasks in the RAIL are done. Nothing is live from `main` yet: thetaxias.org still runs on GoDaddy, and GitHub Pages is not on.
 - **Every other branch is fully contained in `launch-prep`.** Verified 2026-11-23 with `git rev-list --count origin/launch-prep..origin/<branch>` = 0 for all of them. They are kept only until the team has seen this note, then they will be deleted.
 
 ## Why this was needed
