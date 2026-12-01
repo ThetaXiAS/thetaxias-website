@@ -62,12 +62,28 @@
           <h1 class="reveal">News and <em>events</em></h1>
           <p class="lead reveal" data-delay="1">What&rsquo;s happening at the house, on campus and with our alumni.</p>
           <ul class="page-jump reveal" data-delay="2">
+            <li><a href="#instagram">Instagram</a></li>
             <li><a href="#upcoming">Events</a></li>
             <li><a href="#around">Photos</a></li>
             <li><a href="#newsletter-title">Taxi News</a></li>
           </ul>
         </div>
         <div class="photo reveal" data-delay="1"><img src="assets/images/brothers-spring-2026.jpg" alt="Alpha Sigma brothers in navy Theta Xi shirts outside the chapter house, May 2026" width="1200" height="896"></div>
+      </div>
+    </section>
+
+    <section class="section" id="instagram" aria-labelledby="ig-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="ig-title">Follow us on <em>Instagram</em></h2>
+          <p>The newest photos from the house go up on Instagram first.</p>
+        </div>
+        <!-- Instagram feed (RAIL item 37). To turn on the live feed, paste the Behold feed ID into
+             data/site.json (HOWTO.md, "Turn on the Instagram feed"). The button below always shows. -->
+        <div id="ig-feed" data-render="instagram"></div>
+        <div class="actions reveal" style="margin-top:1.75rem">
+          <a class="button" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener">@bu_theta.xi on Instagram <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
       </div>
     </section>
 
@@ -111,12 +127,20 @@
             <figcaption>Summer work week at the house, August 2026</figcaption>
           </figure>
           <figure>
-            <div class="photo"><img src="assets/images/house-game-room.jpg" alt="The pool table in the chapter house game room" width="900" height="1200" loading="lazy"></div>
-            <figcaption>The game room, fall 2026</figcaption>
+            <div class="photo"><img src="assets/images/house-game-room.jpg" alt="The pool table in the Alumni Room at the chapter house" width="900" height="1200" loading="lazy"></div>
+            <figcaption>The Alumni Room pool table, fall 2026</figcaption>
           </figure>
           <figure>
-            <div class="photo"><img src="assets/images/house-tv-lounge.jpg" alt="The TV lounge at the chapter house" width="900" height="1200" loading="lazy"></div>
-            <figcaption>The TV lounge, fall 2026</figcaption>
+            <div class="photo"><img src="assets/images/house-tv-lounge.jpg" alt="The TV lounge and presentation area at the chapter house" width="900" height="1200" loading="lazy"></div>
+            <figcaption>The TV lounge and presentation area. We won the TV through an academic award.</figcaption>
+          </figure>
+          <figure class="feature">
+            <div class="photo"><img src="assets/images/blue-iris-brothers-2026.jpg" alt="The 2026 Blue Iris Scholarship recipients Sam Albrecht, Robert Day and Elijah Sering kneeling with their checks in front of the Theta Xi banner, with six others standing behind them" width="1600" height="1200" loading="lazy"></div>
+            <figcaption>Blue Iris Scholarship day, November 2026</figcaption>
+          </figure>
+          <figure class="wide-sm">
+            <div class="photo"><img src="assets/images/alumni-room-presentation-2026.jpg" alt="A full Alumni Room watching the Blue Iris Scholarship presentation on the big TV" width="1200" height="1152" loading="lazy"></div>
+            <figcaption>A packed Alumni Room for the Blue Iris presentation, November 2026</figcaption>
           </figure>
         </div>
       </div>
@@ -131,21 +155,6 @@
         <!-- Newsletters come from data/newsletters.json (HOWTO.md, "Add a newsletter"). Newest shows first.
              This section hides itself while the list is empty. -->
         <div class="downloads reveal" data-delay="1" data-render="newsletters" aria-busy="true"></div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="ig-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 id="ig-title">Follow us on <em>Instagram</em></h2>
-          <p>The newest photos from the house go up on Instagram first.</p>
-        </div>
-        <!-- Instagram feed (RAIL item 37). To turn on the live feed, paste the Behold feed ID into
-             data/site.json (HOWTO.md, "Turn on the Instagram feed"). The button below always shows. -->
-        <div id="ig-feed" data-render="instagram"></div>
-        <div class="actions reveal" style="margin-top:1.75rem">
-          <a class="button" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener">@bu_theta.xi on Instagram <span class="arrow" aria-hidden="true">&rarr;</span></a>
-        </div>
       </div>
     </section>
 

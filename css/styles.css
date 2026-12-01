@@ -1418,6 +1418,8 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
 @media (max-width: 640px) {
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery .feature .photo { flex: none; aspect-ratio: 4 / 3; min-height: 0; }
+  .gallery .wide-sm { grid-column: span 2; }
+  .gallery .wide-sm .photo { aspect-ratio: 4 / 3; }
 }
 
 /* Why Theta Xi teaser on Home (the quotes live on why.html). Kept short: it is a link out, not a section. */
