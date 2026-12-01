@@ -19,9 +19,9 @@ content:
         type: select
         required: true
         options:
-          values: [Executive board, Brothers, Associate members]
-      - { name: role, label: Position now (or Brother / Associate member), type: string }
-      - { name: roll, label: Roll number (digits only, leave empty for associate members), type: string }
+          values: [Executive board, Brothers]
+      - { name: role, label: Position now (or Brother), type: string }
+      - { name: roll, label: Roll number (digits only), type: string }
       - { name: photo, label: Photo (portrait works best), type: image }
       - name: standing
         label: Class standing

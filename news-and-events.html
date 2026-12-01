@@ -57,9 +57,17 @@
   <main id="main">
 
     <section class="page-head">
-      <div class="container">
-        <h1 class="reveal">News and <em>events</em></h1>
-        <p class="lead reveal" data-delay="1">What&rsquo;s happening at the house, on campus and with our alumni.</p>
+      <div class="container page-head-grid">
+        <div>
+          <h1 class="reveal">News and <em>events</em></h1>
+          <p class="lead reveal" data-delay="1">What&rsquo;s happening at the house, on campus and with our alumni.</p>
+          <ul class="page-jump reveal" data-delay="2">
+            <li><a href="#upcoming">Events</a></li>
+            <li><a href="#around">Photos</a></li>
+            <li><a href="#newsletter-title">Taxi News</a></li>
+          </ul>
+        </div>
+        <div class="photo reveal" data-delay="1"><img src="assets/images/brothers-spring-2026.jpg" alt="Alpha Sigma brothers in navy Theta Xi shirts outside the chapter house, May 2026" width="1200" height="896"></div>
       </div>
     </section>
 
@@ -81,6 +89,43 @@
       </div>
     </section>
 
+    <section class="section" aria-labelledby="around">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="around">Around the <em>chapter</em></h2>
+          <p>A few moments from this year at the house and on campus.</p>
+        </div>
+        <!-- Photo gallery. To add one, copy a <figure> block, put the photo in assets/images,
+             and write a short caption with the month and year. -->
+        <div class="gallery" data-stagger>
+          <figure class="feature">
+            <div class="photo"><img src="assets/images/bid-day-2026.jpg" alt="Theta Xi brothers on stage at Bradley's Bid Day on the quad, September 2026" width="1600" height="960" loading="lazy"></div>
+            <figcaption>Bid Day on the quad, September 2026</figcaption>
+          </figure>
+          <figure>
+            <div class="photo"><img src="assets/images/new-members-2026.jpg" alt="Ten new members holding their new member books in front of the Theta Xi banner" width="1600" height="1200" loading="lazy"></div>
+            <figcaption>Our newest members, September 2026</figcaption>
+          </figure>
+          <figure>
+            <div class="photo"><img src="assets/images/kaboom-2026.jpg" alt="Brothers and a friend posing with Kaboom, the Bradley mascot" width="828" height="828" loading="lazy"></div>
+            <figcaption>With Kaboom on campus, October 2026</figcaption>
+          </figure>
+          <figure>
+            <div class="photo"><img src="assets/images/graduates-2026.jpg" alt="Five graduates in caps, gowns and Theta Xi stoles on the house steps" width="1125" height="1200" loading="lazy"></div>
+            <figcaption>Our spring graduates, May 2026</figcaption>
+          </figure>
+          <figure>
+            <div class="photo"><img src="assets/images/work-week-2026.jpg" alt="A brother sanding the back door frame of the chapter house" width="900" height="1200" loading="lazy"></div>
+            <figcaption>Summer work week at the house, August 2026</figcaption>
+          </figure>
+          <figure>
+            <div class="photo"><img src="assets/images/house-game-room.jpg" alt="The pool table in the chapter house game room" width="900" height="1200" loading="lazy"></div>
+            <figcaption>The game room, fall 2026</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="section band tight" id="newsletter" aria-labelledby="newsletter-title">
       <div class="container split">
         <div class="reveal">
@@ -96,19 +141,14 @@
     <section class="section" aria-labelledby="ig-title">
       <div class="container">
         <div class="section-head reveal">
-          <h2 id="ig-title">Latest from <em>Instagram</em></h2>
-          <p>Our latest posts.</p>
+          <h2 id="ig-title">Follow us on <em>Instagram</em></h2>
+          <p>The newest photos from the house go up on Instagram first.</p>
         </div>
         <!-- Instagram feed (RAIL item 37). To turn on the live feed, paste the Behold feed ID into
-             data/site.json (HOWTO.md, "Turn on the Instagram feed"). Until then the tiles below link to the profile. -->
+             data/site.json (HOWTO.md, "Turn on the Instagram feed"). Until then only the button below shows. -->
         <div id="ig-feed" data-render="instagram"></div>
-        <div class="ig-grid" id="ig-fallback" data-stagger>
-          <a class="ig-post" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener"><div class="photo-slot"><span>Latest post</span></div></a>
-          <a class="ig-post" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener"><div class="photo-slot"><span>Post 2</span></div></a>
-          <a class="ig-post" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener"><div class="photo-slot"><span>Post 3</span></div></a>
-        </div>
-        <div class="actions reveal" style="margin-top:1.75rem">
-          <a class="button ghost" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener">Follow on Instagram</a>
+        <div class="actions reveal" id="ig-fallback">
+          <a class="button" href="https://www.instagram.com/bu_theta.xi" target="_blank" rel="noopener">@bu_theta.xi on Instagram <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </section>

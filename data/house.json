@@ -1,23 +1,16 @@
 [
   {
-    "section": "Rooms",
-    "caption": "A room rebuild, loft by loft",
-    "photo": "assets/images/house-renovation.jpg",
-    "alt": "Brothers painting and building lofts during a chapter house room rebuild",
+    "section": "Amenities",
+    "caption": "The game room",
+    "photo": "assets/images/house-game-room.jpg",
+    "alt": "The pool table with blue felt in the chapter house game room, with composite photos on the wall, October 2026",
     "featured": true
   },
   {
-    "section": "Rooms",
-    "caption": "A brother's room",
-    "photo": "",
-    "alt": "",
-    "featured": false
-  },
-  {
-    "section": "Rooms",
-    "caption": "Shared room",
-    "photo": "",
-    "alt": "",
+    "section": "Amenities",
+    "caption": "The TV lounge",
+    "photo": "assets/images/house-tv-lounge.jpg",
+    "alt": "The chapter house TV lounge with a big wall TV, game consoles and couches, October 2026",
     "featured": false
   },
   {
@@ -36,14 +29,21 @@
   },
   {
     "section": "Amenities",
-    "caption": "Common space",
+    "caption": "More to see in person",
     "photo": "",
     "alt": "",
     "featured": false
   },
   {
-    "section": "Amenities",
-    "caption": "More to see in person",
+    "section": "Rooms",
+    "caption": "A brother's room",
+    "photo": "",
+    "alt": "",
+    "featured": false
+  },
+  {
+    "section": "Rooms",
+    "caption": "Shared room",
     "photo": "",
     "alt": "",
     "featured": false
