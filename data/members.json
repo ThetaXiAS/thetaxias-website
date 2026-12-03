@@ -120,11 +120,19 @@
     "roll": "1024"
   },
   {
-    "name": "Harvey Newcomb",
+    "name": "Harvey Newcomb IV",
     "senior": true,
     "group": "Brothers",
     "role": "Brother",
-    "roll": "1018"
+    "roll": "1018",
+    "photo": "assets/images/members/harvey-newcomb.jpg",
+    "standing": "Senior",
+    "grad_year": "2027",
+    "major": "Sports Communication",
+    "hometown": "Evanston, Illinois",
+    "pledge_class": "Fall 2023",
+    "past_positions": "Secretary, PR, Food Chair, Head of J-Board",
+    "bio": "I'm a sports broadcaster, videographer, reporter, journalist, and storyteller with a huge passion for covering athletes and teams in the Peoria area at all levels, currently working as a sports photographer/reporter at WMBD-TV in Peoria. I'm also the Vice President of BravesVision, Bradley's sports broadcasting club. Outside of sports media, I'm interested in YouTube, politics, frisbee golf, model tanks, and I'm always looking to grow as a person and as a brother. I'll miss this fraternity a lot after I graduate."
   },
   {
     "name": "Gabe Fernandes",
