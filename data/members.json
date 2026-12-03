@@ -66,6 +66,7 @@
   },
   {
     "name": "Hunter Bent",
+    "senior": true,
     "group": "Brothers",
     "role": "Risk Chair",
     "roll": "1016"
@@ -113,12 +114,14 @@
   },
   {
     "name": "Jack Tschosik",
+    "senior": true,
     "group": "Brothers",
     "role": "Brother",
     "roll": "1024"
   },
   {
     "name": "Harvey Newcomb",
+    "senior": true,
     "group": "Brothers",
     "role": "Brother",
     "roll": "1018"
