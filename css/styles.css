@@ -1256,6 +1256,8 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
   line-clamp: var(--bio-lines, 8);
   overflow: hidden;
 }
+/* While cut, swap the bottom padding for a same-color border so no half line peeks out under the last line */
+.members .member-bio:not(.is-open) { padding-bottom: 0; border-bottom: 0.7rem solid var(--surface-2); }
 .members .member-bio.is-open { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
 .bio-toggle {
   align-self: flex-start;
@@ -1348,6 +1350,8 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
   .member-plate h4, .members.compact-grid .member-plate h4 { font-size: 1.15rem; }
   .member-year { grid-column: 2; grid-row: 2; margin: 0.4rem 0 0; padding: 0; }
   .member-bio { grid-column: 1 / -1; min-height: 0; margin: 0.8rem 0 0; font-size: 0.9rem; padding: 0.65rem 0.75rem; }
+  .members .member-bio:not(.is-open) { padding-bottom: 0; border-bottom-width: 0.65rem; }
+  .member-facts { grid-column: 2; margin: 0.3rem 0 0; padding: 0; }
   .member-positions { grid-column: 1 / -1; padding: 0.6rem 0 0; }
   .bio-toggle { grid-column: 1 / -1; justify-self: start; margin: 0.35rem 0 0; }
   .house-visit { flex-direction: column; align-items: flex-start; }
