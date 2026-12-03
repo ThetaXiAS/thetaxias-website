@@ -57,6 +57,10 @@
 
   // ---- renderers: each one gets the container and its data and returns nothing ----
 
+  // Gavin asked for his own bio to be the longest one that shows in full. Every bio
+  // gets as many lines as his needs at the current screen width; longer ones get Read more.
+  var BIO_BASELINE = "Gavin Roby";
+
   var renderers = {
     members: function (box, rows) {
       var group = box.getAttribute("data-group");
@@ -110,6 +114,7 @@
         var bioId = "bio-" + String(m.name).toLowerCase().replace(/[^a-z0-9]+/g, "-");
         var bio = el("p", "member-bio", m.bio);
         bio.id = bioId;
+        if (m.name === BIO_BASELINE) bio.setAttribute("data-baseline", "");
         card.appendChild(bio);
         if (has(m.bio)) {
           var more = el("button", "bio-toggle", "Read more");
@@ -304,6 +309,16 @@
   // grid the same height. Phones show one card per row, so they skip the height matching.
   function fitMembers() {
     var phone = window.matchMedia("(max-width: 640px)").matches;
+    var base = document.querySelector(".member-bio[data-baseline]");
+    if (base) {
+      var wasOpen = base.classList.contains("is-open");
+      base.classList.add("is-open");
+      var cs = getComputedStyle(base);
+      var lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.5;
+      var textH = base.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+      if (!wasOpen) base.classList.remove("is-open");
+      if (textH > 0) document.documentElement.style.setProperty("--bio-lines", Math.max(4, Math.round(textH / lh)));
+    }
     Array.prototype.forEach.call(document.querySelectorAll(".members"), function (grid) {
       var cards = Array.prototype.slice.call(grid.querySelectorAll(".member"));
       if (!cards.length) return;
