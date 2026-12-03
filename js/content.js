@@ -60,9 +60,14 @@
   var renderers = {
     members: function (box, rows) {
       var group = box.getAttribute("data-group");
-      rows.filter(function (m) { return m.group === group; }).forEach(function (m) {
+      // Seniors (marked "senior": true in members.json) go first in their section.
+      // sort() keeps everyone else in the order they're listed.
+      var isSenior = function (m) { return m.senior === true; };
+      rows.filter(function (m) { return m.group === group; })
+        .sort(function (a, b) { return (isSenior(b) ? 1 : 0) - (isSenior(a) ? 1 : 0); })
+        .forEach(function (m) {
         var exec = group === "Executive board";
-        var card = el("article", "member " + (exec ? "exec" : "compact"));
+        var card = el("article", "member " + (exec ? "exec" : "compact") + (isSenior(m) ? " senior" : ""));
         if (has(m.photo)) {
           card.appendChild(photo(m.photo, m.name));
         } else {

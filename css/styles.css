@@ -1218,6 +1218,12 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
   transition: border-color 0.3s var(--ease), transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
 .members .member:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--shadow); }
+/* Seniors: bold silver outline so they stand out */
+.members .member.senior {
+  border: 3px solid #a7adb5;
+  box-shadow: 0 0 0 1px #d9dde2 inset, 0 2px 10px rgba(120, 128, 138, 0.25);
+}
+.members .member.senior:hover { border-color: #8d949d; }
 .members .member .photo-slot, .members .member .photo { aspect-ratio: 4 / 5; min-height: 0; margin-bottom: 0.9rem; }
 .members.compact-grid .member .photo-slot, .members.compact-grid .member .photo { aspect-ratio: 1 / 1; }
 .members .member .photo-slot .initials { font-size: 2.6rem; }
