@@ -68,7 +68,12 @@
     "name": "Justin Seul",
     "group": "Brothers",
     "role": "Member Education and Brotherhood Chair",
-    "roll": "1031"
+    "roll": "1031",
+    "grad_year": "2028",
+    "major": "Manufacturing Engineering Technology",
+    "hometown": "West Chicago, Illinois",
+    "pledge_class": "Fall 2025",
+    "bio": "In my free time, I enjoy listening to music and playing video games. I joined the fraternity to build lifelong connections and get to know everyone on a deeper level. Serving as Brotherhood Chair has been a great way to get involved and help bring the chapter closer together."
   },
   {
     "name": "Tony Sendeha",
@@ -127,7 +132,14 @@
     "name": "Romeo Rosas",
     "group": "Brothers",
     "role": "Brother",
-    "roll": "1037"
+    "roll": "1037",
+    "photo": "assets/images/members/romeo-rosas.jpg",
+    "grad_year": "2029",
+    "major": "Music & Entertainment Industry",
+    "hometown": "Moline, Illinois",
+    "pledge_class": "Spring 2026",
+    "past_positions": "Sports Chair",
+    "bio": "There's nothing I love more than to explore! My goal in life is to craft some sort of experiential journey that I can look back upon fondly. That includes my time here at Theta Xi."
   },
   {
     "name": "Robert Day",
