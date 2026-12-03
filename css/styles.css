@@ -1248,6 +1248,45 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
   line-height: 1.5;
 }
 .member-bio:empty::before { content: "Bio coming soon."; font-style: italic; color: var(--muted); }
+/* Bios stop after 6 lines so the cards line up. "Read more" opens the rest. */
+.members .member-bio {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+  overflow: hidden;
+}
+.members .member-bio.is-open { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
+.bio-toggle {
+  align-self: flex-start;
+  margin: 0.4rem 0.35rem 0;
+  padding: 0.25rem 0.45rem;
+  min-height: 28px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bio-toggle:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bio-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.bio-toggle[hidden] { display: none; }
+/* Small full-color crest in the bottom right corner of each member photo */
+.members .member .photo, .members .member .photo-slot { position: relative; }
+.members .member .member-crest {
+  position: absolute;
+  right: 6%;
+  bottom: 5%;
+  width: 17%;
+  min-width: 18px;
+  max-width: 42px;
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45));
+}
 .member-positions { margin-top: auto; padding-top: 0.8rem; font-size: 0.85rem; }
 .member-positions div { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: 0.5rem; padding: 0.3rem 0; border-top: 1px solid var(--line); }
 .member-positions dt { color: var(--muted); font-weight: 600; letter-spacing: 0.04em; }
@@ -1310,6 +1349,8 @@ figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
   .member-year { grid-column: 2; grid-row: 2; margin: 0.4rem 0 0; padding: 0; }
   .member-bio { grid-column: 1 / -1; min-height: 0; margin: 0.8rem 0 0; font-size: 0.9rem; padding: 0.65rem 0.75rem; }
   .member-positions { grid-column: 1 / -1; padding: 0.6rem 0 0; }
+  .members .member-bio { -webkit-line-clamp: 4; line-clamp: 4; }
+  .bio-toggle { grid-column: 1 / -1; justify-self: start; margin: 0.35rem 0 0; }
   .house-visit { flex-direction: column; align-items: flex-start; }
 }
 

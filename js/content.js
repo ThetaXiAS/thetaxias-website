@@ -70,14 +70,22 @@
         .forEach(function (m) {
         var exec = group === "Executive board";
         var card = el("article", "member " + (exec ? "exec" : "compact") + (isSenior(m) ? " senior" : ""));
+        var pic;
         if (has(m.photo)) {
-          card.appendChild(photo(m.photo, m.name));
+          pic = photo(m.photo, m.name);
         } else {
-          var s = el("div", "photo-slot");
-          s.setAttribute("aria-hidden", "true");
-          s.appendChild(el("span", "initials", initials(m.name)));
-          card.appendChild(s);
+          pic = el("div", "photo-slot");
+          pic.setAttribute("aria-hidden", "true");
+          pic.appendChild(el("span", "initials", initials(m.name)));
         }
+        // Small full-color crest in the bottom right corner of every photo
+        var crest = document.createElement("img");
+        crest.className = "member-crest";
+        crest.src = "assets/images/crest.png";
+        crest.alt = "";
+        crest.setAttribute("aria-hidden", "true");
+        pic.appendChild(crest);
+        card.appendChild(pic);
         var plate = el("div", "member-plate");
         plate.appendChild(el("p", "member-role", m.role));
         plate.appendChild(el("h4", "", m.name));
@@ -97,7 +105,25 @@
           facts.forEach(function (f) { ul.appendChild(el("li", "", f)); });
           card.appendChild(ul);
         }
-        card.appendChild(el("p", "member-bio", m.bio));
+        // Bios are cut off at a set height so the cards line up. Long ones get a
+        // Read more button (fitMembers below decides which ones need it).
+        var bioId = "bio-" + String(m.name).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+        var bio = el("p", "member-bio", m.bio);
+        bio.id = bioId;
+        card.appendChild(bio);
+        if (has(m.bio)) {
+          var more = el("button", "bio-toggle", "Read more");
+          more.type = "button";
+          more.hidden = true;
+          more.setAttribute("aria-expanded", "false");
+          more.setAttribute("aria-controls", bioId);
+          more.addEventListener("click", function () {
+            var open = bio.classList.toggle("is-open");
+            more.setAttribute("aria-expanded", open ? "true" : "false");
+            more.textContent = open ? "Show less" : "Read more";
+          });
+          card.appendChild(more);
+        }
         var dl = el("dl", "member-positions");
         var now = el("div"); now.appendChild(el("dt", "", "Now")); now.appendChild(el("dd", "", m.role));
         var before = el("div"); before.appendChild(el("dt", "", "Before")); before.appendChild(el("dd", "", m.past_positions));
@@ -274,10 +300,37 @@
     });
   });
 
+  // Member cards: show Read more only on bios that got cut off, and give every card in a
+  // grid the same height. Phones show one card per row, so they skip the height matching.
+  function fitMembers() {
+    var phone = window.matchMedia("(max-width: 640px)").matches;
+    Array.prototype.forEach.call(document.querySelectorAll(".members"), function (grid) {
+      var cards = Array.prototype.slice.call(grid.querySelectorAll(".member"));
+      if (!cards.length) return;
+      cards.forEach(function (card) {
+        card.style.minHeight = "";
+        var bio = card.querySelector(".member-bio"), btn = card.querySelector(".bio-toggle");
+        if (bio && btn && !bio.classList.contains("is-open")) btn.hidden = bio.scrollHeight <= bio.clientHeight + 2;
+      });
+      if (phone) return;
+      grid.style.alignItems = "start";
+      var tallest = 0;
+      cards.forEach(function (card) {
+        if (!card.querySelector(".member-bio.is-open")) tallest = Math.max(tallest, card.offsetHeight);
+      });
+      grid.style.alignItems = "";
+      cards.forEach(function (card) { card.style.minHeight = tallest + "px"; });
+    });
+  }
+  var fitTimer;
+  window.addEventListener("resize", function () { clearTimeout(fitTimer); fitTimer = setTimeout(fitMembers, 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitMembers);
+
   // The page gets taller once the content is in. If someone arrived on a #section link,
   // scroll to it again so they land in the right place.
   Promise.all(jobs).then(function () {
     document.documentElement.classList.add("content-ready");
+    fitMembers();
     if (location.hash && location.hash.length > 1) {
       var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
       if (target) target.scrollIntoView();
