@@ -110,14 +110,28 @@
   {
     "name": "Grady Burson",
     "group": "Brothers",
-    "role": "Mental Health Chair"
+    "role": "Mental Health Chair",
+    "photo": "assets/images/members/grady-burson.jpg",
+    "standing": "Freshman",
+    "grad_year": "2030",
+    "major": "Mechanical Engineering",
+    "hometown": "Twinsburg, Ohio",
+    "pledge_class": "Fall 2026",
+    "bio": "I am a freshman studying mechanical engineering. A fruition of joining the fraternity is the lifelong friendships and opportunities this provides. I wish to improve this brotherhood for those who come after me."
   },
   {
     "name": "Jack Tschosik",
     "senior": true,
     "group": "Brothers",
     "role": "Brother",
-    "roll": "1024"
+    "roll": "1024",
+    "photo": "assets/images/members/jack-tschosik.jpg",
+    "standing": "Senior",
+    "grad_year": "2027",
+    "major": "Middle School English Education",
+    "hometown": "Batavia, Illinois",
+    "pledge_class": "Spring 2024",
+    "bio": "I can confidently say that I would not be where I am today without Theta Xi. I joined Spring of my Freshman year, and it has been the best decision I have ever made. The other brothers support me in my endeavors as an educator, and their positivity has helped me push through the most rigorous workload of my life. I aim to be an amazing teacher one day, and my time here has really helped me develop the skills needed to be the best educator I can be."
   },
   {
     "name": "Harvey Newcomb IV",
@@ -179,7 +193,13 @@
   {
     "name": "Isaac Calderon",
     "group": "Brothers",
-    "role": "Brother"
+    "role": "Brother",
+    "photo": "assets/images/members/isaac-calderon.jpg",
+    "grad_year": "2030",
+    "major": "Corporate Finance",
+    "hometown": "Chicago, Illinois",
+    "pledge_class": "Fall 2026",
+    "bio": "I'm a Finance major at Bradley University from Chicago. I enjoy hanging out with friends and family and being part of Theta Xi."
   },
   {
     "name": "Reece Ehlermann",
