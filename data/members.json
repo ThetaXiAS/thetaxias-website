@@ -9,7 +9,13 @@
     "name": "Domantas Balsys",
     "group": "Executive board",
     "role": "Vice President",
-    "roll": "1034"
+    "roll": "1034",
+    "photo": "assets/images/members/domantas-balsys.jpg",
+    "grad_year": "2029",
+    "major": "Biomedical Science / Pre-Med",
+    "hometown": "Plainfield, Illinois",
+    "pledge_class": "Fall 2025",
+    "bio": "I enjoy reading, playing video games, listening to music, and playing sports with friends. I've been given the opportunity to interact and play an important role within this fraternity and I am extremely grateful to all the members and the alumni and parents that continue to support us and our education. I am pursuing the path of a doctor and am currently a volunteer firefighter and eventual EMT for the West Peoria Fire Department."
   },
   {
     "name": "Adam Ondracek",
@@ -177,7 +183,13 @@
     "name": "Robert Day",
     "group": "Brothers",
     "role": "Brother",
-    "roll": "1038"
+    "roll": "1038",
+    "photo": "assets/images/members/robert-day.jpg",
+    "grad_year": "2029",
+    "major": "Mechanical Engineering (robotics focus)",
+    "hometown": "Bettendorf, Iowa",
+    "pledge_class": "Spring 2026",
+    "bio": "I have a passion and drive to help improve the lives of those around me, whether through my work as a mechanical engineer or through leadership roles on campus as a Resident Advisor and Engineering Department Ambassador. Because of Theta Xi, I've truly found my people, an organization that pushes me to grow, and opportunities to support my campus community."
   },
   {
     "name": "Simon Bruening-Wright",
@@ -188,7 +200,13 @@
   {
     "name": "Sam Albrecht",
     "group": "Brothers",
-    "role": "Brother"
+    "role": "Brother",
+    "photo": "assets/images/members/sam-albrecht.jpg",
+    "grad_year": "2029",
+    "major": "Electrical Engineering",
+    "hometown": "Mt. Zion, Illinois",
+    "pledge_class": "Fall 2026",
+    "bio": "I enjoy listening to all kinds of music, physical activity, especially weight lifting and combat sports, and reading fiction and fantasy books. I'm always looking for something new to try and that is part of why I joined Theta Xi. I also joined because of the fantastic friendships I have made with the people, and I hope to continue that attitude of friendliness into the future of this fraternity."
   },
   {
     "name": "Isaac Calderon",
