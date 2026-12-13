@@ -52,12 +52,24 @@
   {
     "name": "James Fleming",
     "group": "Executive board",
-    "role": "Scholarship"
+    "role": "Scholarship",
+    "photo": "assets/images/members/james-fleming.jpg",
+    "grad_year": "2030",
+    "major": "Civil Engineering",
+    "hometown": "Dyer, Indiana",
+    "pledge_class": "Fall 2026",
+    "bio": "I enjoy being able to problem solve and take on challenges that push me to think of new things as well as strive to do well in school. I'm passionate about making connections and making the most of opportunities, so I get involved and aim to make an impact within organizations that I'm a part of. Outside of school, I enjoy fishing, camping, spending time with my friends, and getting active. I look forward to my next few years being a part of Theta Xi and the brotherhood that will come with it."
   },
   {
     "name": "Hudson Turman",
     "group": "Executive board",
-    "role": "Recruitment"
+    "role": "Recruitment",
+    "photo": "assets/images/members/hudson-turman.jpg",
+    "grad_year": "2030",
+    "major": "Civil Engineering",
+    "hometown": "Amarillo, Texas",
+    "pledge_class": "Fall 2026",
+    "bio": "Outside of Theta Xi, I compete on Bradley's Speech Team and was the 2026 national champion in United States Extemporaneous Speaking. In my free time, I enjoy playing guitar and lacrosse, and I have a strong interest in leadership and public speaking."
   },
   {
     "name": "Alejandro Wilson",
@@ -195,7 +207,12 @@
     "name": "Simon Bruening-Wright",
     "group": "Brothers",
     "role": "Brother",
-    "roll": "1040"
+    "roll": "1040",
+    "grad_year": "2029",
+    "major": "Game Design",
+    "hometown": "Shaker Heights, Ohio",
+    "pledge_class": "Spring 2026",
+    "bio": "Simon is an aspiring game developer currently studying game design at Bradley University. He plans on starting his own indie game company post graduation. In his free time, he enjoys hanging out and playing games with friends."
   },
   {
     "name": "Samuel Albrecht",
@@ -222,7 +239,13 @@
   {
     "name": "Reece Ehlermann",
     "group": "Brothers",
-    "role": "Brother"
+    "role": "Brother",
+    "photo": "assets/images/members/reece-ehlermann.jpg",
+    "grad_year": "2030",
+    "major": "MIS and Political Science (double major)",
+    "hometown": "Ballwin, Missouri",
+    "pledge_class": "Fall 2026",
+    "bio": "I like to DJ and make music in my free time. I enjoy finance and politics."
   },
   {
     "name": "Eli Sering",
