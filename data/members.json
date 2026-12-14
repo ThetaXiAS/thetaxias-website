@@ -3,7 +3,8 @@
     "name": "Cooper Pensinger",
     "group": "Executive board",
     "role": "President",
-    "roll": "1026"
+    "roll": "1026",
+    "senior": false
   },
   {
     "name": "Domantas Balsys",
@@ -15,13 +16,15 @@
     "major": "Biomedical Science / Pre-Med",
     "hometown": "Plainfield, Illinois",
     "pledge_class": "Fall 2025",
-    "bio": "I enjoy reading, playing video games, listening to music, and playing sports with friends. I've been given the opportunity to interact and play an important role within this fraternity and I am extremely grateful to all the members and the alumni and parents that continue to support us and our education. I am pursuing the path of a doctor and am currently a volunteer firefighter and eventual EMT for the West Peoria Fire Department."
+    "bio": "I enjoy reading, playing video games, listening to music, and playing sports with friends. I've been given the opportunity to interact and play an important role within this fraternity and I am extremely grateful to all the members and the alumni and parents that continue to support us and our education. I am pursuing the path of a doctor and am currently a volunteer firefighter and eventual EMT for the West Peoria Fire Department.",
+    "senior": false
   },
   {
     "name": "Adam Ondracek",
     "group": "Executive board",
     "role": "Treasurer",
-    "roll": "1025"
+    "roll": "1025",
+    "senior": false
   },
   {
     "name": "Gavin Roby",
@@ -35,7 +38,8 @@
     "hometown": "Lake Forest, Illinois",
     "pledge_class": "Spring 2025",
     "bio": "I have a passion for using my spare time to learn about the latest technology and innovate with it. I love utilizing AI, my knowledge, and my resources to make the fraternity a better place. Theta Xi has given me some lifelong friends and great connections, so it is my goal to leave this fraternity better than I found it.",
-    "past_positions": "Secretary (2025)"
+    "past_positions": "Secretary (2025)",
+    "senior": false
   },
   {
     "name": "Connor Topf",
@@ -47,7 +51,8 @@
     "major": "Computer Information Systems",
     "hometown": "Darien, Illinois",
     "pledge_class": "Fall 2026",
-    "bio": "I'm a freshman studying Computer Information Systems. I like figuring out how systems work under the hood, and lately I've been getting into AI and how to make models run more efficiently. I'm excited to meet new people and help support my brothers in the fraternity!"
+    "bio": "I'm a freshman studying Computer Information Systems. I like figuring out how systems work under the hood, and lately I've been getting into AI and how to make models run more efficiently. I'm excited to meet new people and help support my brothers in the fraternity!",
+    "senior": false
   },
   {
     "name": "James Fleming",
@@ -58,7 +63,8 @@
     "major": "Civil Engineering",
     "hometown": "Dyer, Indiana",
     "pledge_class": "Fall 2026",
-    "bio": "I enjoy being able to problem solve and take on challenges that push me to think of new things as well as strive to do well in school. I'm passionate about making connections and making the most of opportunities, so I get involved and aim to make an impact within organizations that I'm a part of. Outside of school, I enjoy fishing, camping, spending time with my friends, and getting active. I look forward to my next few years being a part of Theta Xi and the brotherhood that will come with it."
+    "bio": "I enjoy being able to problem solve and take on challenges that push me to think of new things as well as strive to do well in school. I'm passionate about making connections and making the most of opportunities, so I get involved and aim to make an impact within organizations that I'm a part of. Outside of school, I enjoy fishing, camping, spending time with my friends, and getting active. I look forward to my next few years being a part of Theta Xi and the brotherhood that will come with it.",
+    "senior": false
   },
   {
     "name": "Hudson Turman",
@@ -69,7 +75,8 @@
     "major": "Civil Engineering",
     "hometown": "Amarillo, Texas",
     "pledge_class": "Fall 2026",
-    "bio": "Outside of Theta Xi, I compete on Bradley's Speech Team and was the 2026 national champion in United States Extemporaneous Speaking. In my free time, I enjoy playing guitar and lacrosse, and I have a strong interest in leadership and public speaking."
+    "bio": "Outside of Theta Xi, I compete on Bradley's Speech Team and was the 2026 national champion in United States Extemporaneous Speaking. In my free time, I enjoy playing guitar and lacrosse, and I have a strong interest in leadership and public speaking.",
+    "senior": false
   },
   {
     "name": "Alejandro Wilson",
@@ -80,7 +87,8 @@
     "major": "Mechanical Engineering",
     "hometown": "Chicago, Illinois",
     "pledge_class": "Fall 2026",
-    "bio": "Hola soy Alejandro, I love spending time with my friends and watching Bears games with my dad 🐻⬇️. I also enjoy baking whenever I get a chance."
+    "bio": "Hola soy Alejandro, I love spending time with my friends and watching Bears games with my dad 🐻⬇️. I also enjoy baking whenever I get a chance.",
+    "senior": false
   },
   {
     "name": "Hunter Bent",
@@ -93,7 +101,8 @@
     "major": "Industrial Engineering",
     "hometown": "Middletown, IL",
     "pledge_class": "Fall 2023",
-    "bio": "I'm a senior studying Industrial Engineering and will begin Caterpillar's LTDP program in June 2027. Through Theta Xi, I've received life-changing scholarships, built foundational interpersonal and professional skills for my career, and gained a lifelong network of brothers. Watching the brothers and the chapter grow over the past three years has been a privilege. Theta Xi has been a key catalyst in my growth, and I'm excited to see how it continues to grow."
+    "bio": "I'm a senior studying Industrial Engineering and will begin Caterpillar's LTDP program in June 2027. Through Theta Xi, I've received life-changing scholarships, built foundational interpersonal and professional skills for my career, and gained a lifelong network of brothers. Watching the brothers and the chapter grow over the past three years has been a privilege. Theta Xi has been a key catalyst in my growth, and I'm excited to see how it continues to grow.",
+    "senior": true
   },
   {
     "name": "Justin Seul",
@@ -105,31 +114,36 @@
     "major": "Manufacturing Engineering Technology",
     "hometown": "West Chicago, Illinois",
     "pledge_class": "Fall 2025",
-    "bio": "In my free time, I enjoy listening to music and playing video games. I joined the fraternity to build lifelong connections and get to know everyone on a deeper level. Serving as Brotherhood Chair has been a great way to get involved and help bring the chapter closer together."
+    "bio": "In my free time, I enjoy listening to music and playing video games. I joined the fraternity to build lifelong connections and get to know everyone on a deeper level. Serving as Brotherhood Chair has been a great way to get involved and help bring the chapter closer together.",
+    "senior": false
   },
   {
     "name": "Tony Sendeha",
     "group": "Brothers",
     "role": "Social Chair",
-    "roll": "1029"
+    "roll": "1029",
+    "senior": false
   },
   {
     "name": "Zach DeMonte",
     "group": "Brothers",
     "role": "Brotherhood Chair",
-    "roll": "1039"
+    "roll": "1039",
+    "senior": false
   },
   {
     "name": "Gavin Leutgert",
     "group": "Brothers",
     "role": "Ritual Chair",
-    "roll": "1035"
+    "roll": "1035",
+    "senior": false
   },
   {
     "name": "Ryan Angulo",
     "group": "Brothers",
     "role": "Sports Chair",
-    "roll": "1030"
+    "roll": "1030",
+    "senior": false
   },
   {
     "name": "Grady Burson",
@@ -141,7 +155,8 @@
     "major": "Mechanical Engineering",
     "hometown": "Twinsburg, Ohio",
     "pledge_class": "Fall 2026",
-    "bio": "I am a freshman studying mechanical engineering. A fruition of joining the fraternity is the lifelong friendships and opportunities this provides. I wish to improve this brotherhood for those who come after me."
+    "bio": "I am a freshman studying mechanical engineering. A fruition of joining the fraternity is the lifelong friendships and opportunities this provides. I wish to improve this brotherhood for those who come after me.",
+    "senior": false
   },
   {
     "name": "Jack Tschosik",
@@ -154,7 +169,8 @@
     "major": "Middle School English Education",
     "hometown": "Batavia, Illinois",
     "pledge_class": "Spring 2024",
-    "bio": "I can confidently say that I would not be where I am today without Theta Xi. I joined Spring of my Freshman year, and it has been the best decision I have ever made. The other brothers support me in my endeavors as an educator, and their positivity has helped me push through the most rigorous workload of my life. I aim to be an amazing teacher one day, and my time here has really helped me develop the skills needed to be the best educator I can be."
+    "bio": "I can confidently say that I would not be where I am today without Theta Xi. I joined Spring of my Freshman year, and it has been the best decision I have ever made. The other brothers support me in my endeavors as an educator, and their positivity has helped me push through the most rigorous workload of my life. I aim to be an amazing teacher one day, and my time here has really helped me develop the skills needed to be the best educator I can be.",
+    "senior": true
   },
   {
     "name": "Harvey Newcomb IV",
@@ -168,7 +184,8 @@
     "hometown": "Evanston, Illinois",
     "pledge_class": "Fall 2023",
     "bio": "I'm a sports broadcaster, videographer, reporter, journalist, and storyteller with a huge passion for covering athletes and teams in the Peoria area at all levels, currently working as a sports photographer/reporter at WMBD-TV in Peoria. I'm also the Vice President of BravesVision, Bradley's sports broadcasting club. Outside of sports media, I'm interested in YouTube, politics, frisbee golf, model tanks, and I'm always looking to grow as a person and as a brother. I'll miss this fraternity a lot after I graduate.",
-    "past_positions": "Secretary, PR, Food Chair, Head of J-Board"
+    "past_positions": "Secretary, PR, Food Chair, Head of J-Board",
+    "senior": true
   },
   {
     "name": "Gabriel Fernandes",
@@ -179,13 +196,15 @@
     "major": "Advertising and Public Relations, Organizational Communication",
     "hometown": "Bloomington, Illinois",
     "pledge_class": "Fall 2025",
-    "bio": "I am an Advertising and Public Relations and Organizational Communication major from Bloomington, Illinois. In my spare time I love visiting amusement parks and exploring new cities. Theta Xi has allowed me to work with organizations that mean a lot to me and to grow both academically and socially. The resources I have received by being a member have allowed me to pursue my goals in ways I would have struggled with otherwise. My goal with Theta Xi is to innovate and bring new ideas into the chapter, while still celebrating what has made it great over the years."
+    "bio": "I am an Advertising and Public Relations and Organizational Communication major from Bloomington, Illinois. In my spare time I love visiting amusement parks and exploring new cities. Theta Xi has allowed me to work with organizations that mean a lot to me and to grow both academically and socially. The resources I have received by being a member have allowed me to pursue my goals in ways I would have struggled with otherwise. My goal with Theta Xi is to innovate and bring new ideas into the chapter, while still celebrating what has made it great over the years.",
+    "senior": false
   },
   {
     "name": "Alex Safranek",
     "group": "Brothers",
     "role": "Brother",
-    "roll": "1036"
+    "roll": "1036",
+    "senior": false
   },
   {
     "name": "Romeo Rosas",
@@ -198,7 +217,8 @@
     "hometown": "Moline, Illinois",
     "pledge_class": "Spring 2026",
     "bio": "There's nothing I love more than to explore! My goal in life is to craft some sort of experiential journey that I can look back upon fondly. That includes my time here at Theta Xi.",
-    "past_positions": "Sports Chair"
+    "past_positions": "Sports Chair",
+    "senior": false
   },
   {
     "name": "Robert Day",
@@ -210,7 +230,8 @@
     "major": "Mechanical Engineering (robotics focus)",
     "hometown": "Bettendorf, Iowa",
     "pledge_class": "Spring 2026",
-    "bio": "I have a passion and drive to help improve the lives of those around me, whether through my work as a mechanical engineer or through leadership roles on campus as a Resident Advisor and Engineering Department Ambassador. Because of Theta Xi, I've truly found my people, an organization that pushes me to grow, and opportunities to support my campus community."
+    "bio": "I have a passion and drive to help improve the lives of those around me, whether through my work as a mechanical engineer or through leadership roles on campus as a Resident Advisor and Engineering Department Ambassador. Because of Theta Xi, I've truly found my people, an organization that pushes me to grow, and opportunities to support my campus community.",
+    "senior": false
   },
   {
     "name": "Simon Bruening-Wright",
@@ -221,7 +242,8 @@
     "major": "Game Design",
     "hometown": "Shaker Heights, Ohio",
     "pledge_class": "Spring 2026",
-    "bio": "Simon is an aspiring game developer currently studying game design at Bradley University. He plans on starting his own indie game company post graduation. In his free time, he enjoys hanging out and playing games with friends."
+    "bio": "Simon is an aspiring game developer currently studying game design at Bradley University. He plans on starting his own indie game company post graduation. In his free time, he enjoys hanging out and playing games with friends.",
+    "senior": false
   },
   {
     "name": "Samuel Albrecht",
@@ -232,7 +254,8 @@
     "major": "Electrical Engineering",
     "hometown": "Mt. Zion, Illinois",
     "pledge_class": "Fall 2026",
-    "bio": "I enjoy listening to all kinds of music, physical activity, especially weight lifting and combat sports, and reading fiction and fantasy books. I'm always looking for something new to try and that is part of why I joined Theta Xi. I also joined because of the fantastic friendships I have made with the people, and I hope to continue that attitude of friendliness into the future of this fraternity."
+    "bio": "I enjoy listening to all kinds of music, physical activity, especially weight lifting and combat sports, and reading fiction and fantasy books. I'm always looking for something new to try and that is part of why I joined Theta Xi. I also joined because of the fantastic friendships I have made with the people, and I hope to continue that attitude of friendliness into the future of this fraternity.",
+    "senior": false
   },
   {
     "name": "Isaac Calderon",
@@ -243,7 +266,8 @@
     "major": "Corporate Finance",
     "hometown": "Chicago, Illinois",
     "pledge_class": "Fall 2026",
-    "bio": "I'm a Finance major at Bradley University from Chicago. I enjoy hanging out with friends and family and being part of Theta Xi."
+    "bio": "I'm a Finance major at Bradley University from Chicago. I enjoy hanging out with friends and family and being part of Theta Xi.",
+    "senior": false
   },
   {
     "name": "Reece Ehlermann",
@@ -254,11 +278,13 @@
     "major": "MIS and Political Science (double major)",
     "hometown": "Ballwin, Missouri",
     "pledge_class": "Fall 2026",
-    "bio": "I like to DJ and make music in my free time. I enjoy finance and politics."
+    "bio": "I like to DJ and make music in my free time. I enjoy finance and politics.",
+    "senior": false
   },
   {
     "name": "Eli Sering",
     "group": "Brothers",
-    "role": "Brother"
+    "role": "Brother",
+    "senior": false
   }
 ]
