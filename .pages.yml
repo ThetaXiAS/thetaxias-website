@@ -34,6 +34,7 @@ content:
       - { name: pledge_class, label: Pledge class (optional, like Fall 2026), type: string }
       - { name: bio, label: Bio (2 to 3 sentences), type: text }
       - { name: past_positions, label: Past positions in the chapter, type: string }
+      - { name: senior, label: Senior (white border on their card), type: boolean }
 
   - name: alumni-board
     label: Alumni board (About)
