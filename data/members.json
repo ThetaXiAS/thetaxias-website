@@ -287,6 +287,14 @@
     "name": "Eli Sering",
     "group": "Brothers",
     "role": "Brother",
+    "roll": "1045",
+    "photo": "assets/images/EliSeringUWF.jpeg",
+    "standing": "Freshman",
+    "grad_year": "2030",
+    "major": "Elementary Education",
+    "hometown": "Pekin, IL",
+    "pledge_class": "Fall 2026",
+    "bio": "I love hanging out with my brothers, theta xi is the place where I feel I belong due to all the support and love I get from these boys.",
     "senior": false
   }
 ]
