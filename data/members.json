@@ -34,8 +34,8 @@
     "major": "Manufacturing Engineering Technology",
     "hometown": "Lake Forest, Illinois",
     "pledge_class": "Spring 2025",
-    "past_positions": "Secretary (2025)",
-    "bio": "I have a passion for using my spare time to learn about the latest technology and innovate with it. I love utilizing AI, my knowledge, and my resources to make the fraternity a better place. Theta Xi has given me some lifelong friends and great connections, so it is my goal to leave this fraternity better than I found it."
+    "bio": "I have a passion for using my spare time to learn about the latest technology and innovate with it. I love utilizing AI, my knowledge, and my resources to make the fraternity a better place. Theta Xi has given me some lifelong friends and great connections, so it is my goal to leave this fraternity better than I found it.",
+    "past_positions": "Secretary (2025)"
   },
   {
     "name": "Connor Topf",
@@ -84,10 +84,16 @@
   },
   {
     "name": "Hunter Bent",
-    "senior": true,
     "group": "Brothers",
     "role": "Risk Chair",
-    "roll": "1016"
+    "roll": "1016",
+    "photo": "assets/images/Bent, HunterFixed.jpg",
+    "standing": "Senior",
+    "grad_year": "2027",
+    "major": "Industrial Engineering",
+    "hometown": "Middletown, IL",
+    "pledge_class": "Fall 2023",
+    "bio": "I'm a senior studying Industrial Engineering and will begin Caterpillar's LTDP program in June 2027. Through Theta Xi, I've received life-changing scholarships, built foundational interpersonal and professional skills for my career, and gained a lifelong network of brothers. Watching the brothers and the chapter grow over the past three years has been a privilege. Theta Xi has been a key catalyst in my growth, and I'm excited to see how it continues to grow."
   },
   {
     "name": "Justin Seul",
@@ -139,7 +145,6 @@
   },
   {
     "name": "Jack Tschosik",
-    "senior": true,
     "group": "Brothers",
     "role": "Brother",
     "roll": "1024",
@@ -153,7 +158,6 @@
   },
   {
     "name": "Harvey Newcomb IV",
-    "senior": true,
     "group": "Brothers",
     "role": "Brother",
     "roll": "1018",
@@ -163,8 +167,8 @@
     "major": "Sports Communication",
     "hometown": "Evanston, Illinois",
     "pledge_class": "Fall 2023",
-    "past_positions": "Secretary, PR, Food Chair, Head of J-Board",
-    "bio": "I'm a sports broadcaster, videographer, reporter, journalist, and storyteller with a huge passion for covering athletes and teams in the Peoria area at all levels, currently working as a sports photographer/reporter at WMBD-TV in Peoria. I'm also the Vice President of BravesVision, Bradley's sports broadcasting club. Outside of sports media, I'm interested in YouTube, politics, frisbee golf, model tanks, and I'm always looking to grow as a person and as a brother. I'll miss this fraternity a lot after I graduate."
+    "bio": "I'm a sports broadcaster, videographer, reporter, journalist, and storyteller with a huge passion for covering athletes and teams in the Peoria area at all levels, currently working as a sports photographer/reporter at WMBD-TV in Peoria. I'm also the Vice President of BravesVision, Bradley's sports broadcasting club. Outside of sports media, I'm interested in YouTube, politics, frisbee golf, model tanks, and I'm always looking to grow as a person and as a brother. I'll miss this fraternity a lot after I graduate.",
+    "past_positions": "Secretary, PR, Food Chair, Head of J-Board"
   },
   {
     "name": "Gabriel Fernandes",
@@ -193,8 +197,8 @@
     "major": "Music & Entertainment Industry",
     "hometown": "Moline, Illinois",
     "pledge_class": "Spring 2026",
-    "past_positions": "Sports Chair",
-    "bio": "There's nothing I love more than to explore! My goal in life is to craft some sort of experiential journey that I can look back upon fondly. That includes my time here at Theta Xi."
+    "bio": "There's nothing I love more than to explore! My goal in life is to craft some sort of experiential journey that I can look back upon fondly. That includes my time here at Theta Xi.",
+    "past_positions": "Sports Chair"
   },
   {
     "name": "Robert Day",
