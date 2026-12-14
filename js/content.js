@@ -89,6 +89,12 @@
         crest.alt = "";
         crest.setAttribute("aria-hidden", "true");
         pic.appendChild(crest);
+        // Seniors get a "Class of" nameplate under their photo (styled as a portrait mat)
+        if (isSenior(m) && has(m.photo) && has(m.grad_year)) {
+          var nameplate = el("p", "senior-plate", "Class of " + m.grad_year);
+          nameplate.setAttribute("aria-hidden", "true");
+          pic.appendChild(nameplate);
+        }
         card.appendChild(pic);
         var plate = el("div", "member-plate");
         plate.appendChild(el("p", "member-role", m.role));
